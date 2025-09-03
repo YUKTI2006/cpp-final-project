@@ -178,3 +178,12 @@ int main() {
     cout << "\nThank you for using ATM!\n";
     return 0;
 }
+/*
+git remote add origin https://github.com/username/cpp-project.git
+https://github.com/YUKTI2006/cpp-final-project.git
+git branch -M main
+git push -u origin main
+git add project.cpp project.exe
+
+git rm -r --cached *
+*/
